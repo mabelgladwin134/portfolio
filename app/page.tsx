@@ -192,6 +192,7 @@ export default function Home() {
                     <div className="project-card-top"><span>{project.number}</span><span>{project.category}</span></div>
                     <h3>{project.titleLineTwo ? <>{project.title}<br />{project.titleLineTwo}</> : project.title}</h3>
                     <p>{project.description}</p>
+                    {project.url && <span className="project-card-button">View Project <ArrowIcon diagonal /></span>}
                   </>
                 );
 

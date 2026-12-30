@@ -359,15 +359,19 @@ a:focus-visible {
   border: 1px solid #2a3430;
   background: linear-gradient(145deg, rgba(31, 40, 35, .58), rgba(15, 19, 18, .86));
   color: inherit;
-  display: block;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
   text-decoration: none;
   transition: border-color .18s ease, transform .18s ease;
 }
 .project-card:hover { transform: translateY(-2px); border-color: #6a805e; }
-.project-card-top { display: flex; justify-content: space-between; gap: 12px; color: #819087; font-size: clamp(8px, .65vw, 11px); font-weight: 700; letter-spacing: .14em; }
+.project-card-top { width: 100%; display: flex; justify-content: space-between; gap: 12px; color: #819087; font-size: clamp(8px, .65vw, 11px); font-weight: 700; letter-spacing: .14em; }
 .project-card-top span:first-child { color: var(--lime); }
 .project-card h3 { margin: 34px 0 16px; color: #edf0e8; font-family: Georgia, "Times New Roman", serif; font-size: clamp(27px, 2.2vw, 38px); font-weight: 400; letter-spacing: -.035em; line-height: 1.08; }
 .project-card p { max-width: 490px; margin: 0; color: #9aa69d; font-size: clamp(13px, .9vw, 16px); line-height: 1.75; }
+.project-card-button { min-height: 38px; display: inline-flex; align-items: center; justify-content: center; gap: 9px; margin-top: auto; padding: 9px 12px; border: 1px solid #6f805f; color: var(--lime); font-size: 9px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.project-card:hover .project-card-button { border-color: var(--lime); background: rgba(201, 244, 119, .07); }
 
 .results-section { padding-top: 105px; padding-bottom: 112px; }
 .section-title-row { margin-bottom: 37px; }
